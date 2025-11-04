@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .skeleton { @apply animate-pulse bg-gray-200; }
+}
